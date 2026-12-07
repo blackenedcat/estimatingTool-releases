@@ -3,6 +3,28 @@
     <channel>
         <title>EstimationTool</title>
         <item>
+            <title>1.48</title>
+            <description><![CDATA[
+<h3>What's new in 1.48</h3>
+<ul>
+  <li><b>See at a glance how each item prices.</b> Icons beside an item's name mark it as non-discountable (incentives don't apply) or excluded from custom pricing zones, in new proposals, proposal view, refunds and the catalog. Custom items show both.</li>
+  <li><b>Internal documents on items.</b> Admins can attach documents to an item that only your team sees.</li>
+  <li><b>The admin side menu scrolls to the subcategory you tap</b>, and tapping the selected subcategory again scrolls back to it.</li>
+</ul>
+<h3>What's fixed</h3>
+<ul>
+  <li><b>The Exceptions and Expired Items tabs in the admin app load in seconds</b> instead of sometimes staying empty after a relaunch.</li>
+  <li><b>The Deposits tab drops a client as soon as their contract is signed.</b></li>
+</ul>
+]]></description>
+            <pubDate>Mon, 07 Dec 2026 09:04:17 +0200</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.48</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/blackenedcat/estimatingTool-releases/releases/download/admin-v1.48/EstimationTool-1.48.zip" length="26652528" type="application/octet-stream" sparkle:edSignature="qR/dWjJjhZlpD91tNJFyoPYzXMo2/UFMJ1/S5w2iOWrsoBQJTslF0++a/odNETVSjAFhKagjgEe0o/G0xeAjDA=="/>
+        </item>
+
+        <item>
             <title>1.47.3</title>
             <description><![CDATA[
 <h3>What's fixed in 1.47.3</h3>
